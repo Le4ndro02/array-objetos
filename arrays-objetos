@@ -1,0 +1,114 @@
+// Exercício 1: Criar e Iterar sobre um Array
+
+let number = [10, 20, 30, 40, 50];
+for (let i = 0; i < numeros.length; i++) {
+    console.log(numeros[i]);
+}
+number.forEach(num => console.log(num));
+
+// Exercício 2: Manipular um Array
+
+let frutas = ["goiaba", "abacaxi", "manga"];
+frutas.push("melancia");
+frutas.shift();
+console.log(frutas);
+
+// Exercício 3: Filtragem de Array
+
+let número = [1,2,3,4,5,6,7,8.9,10];
+let pares = numeros.filter(num=> num % 2 === 0);
+console.log(pares);
+
+// Exercício 4: Encontrar o maior valor
+
+let alores = [15, 88, 3, 42, 99, 10];
+let maior = Math.max(...valores);
+console.log("maior valor:", maior);
+
+// Exercício 5: Soma dos elementos
+
+let numeros = [5, 10, 15, 20];
+let some = numeros.reduce((total, num) => totak + num, 0);
+console.log("soma:", soma);
+
+// Exercício 6: Criar e acessar um objeto
+
+let pessoa = {
+nome: "Leandro",
+idade: 18,
+profissão: "programador"
+};
+console.log(pessoa.nome);
+console.log(pessoa.idade);
+console.log(pessoa.profissao);
+
+//  Exercício 7: 
+
+let carro = {
+marca: "Toyota",
+modelo: "Supra MK4",
+ano: 1993
+};
+carro.ano = 2025;
+console.log(carro);
+
+// Exercício 8: Adicionar propriedade ao objeto
+
+let livro = {
+  titulo: "Demon Slayer",
+  autor: "Koyoharu Gotouge"
+
+};
+livro.anoDePublicacao = 2016;
+console.log(livro);
+
+// Exercício 9: 
+
+let produto = {
+nome: "violão"
+preço: 1200
+quantidade: 3
+};
+for (let prop in produto) {
+    console.log(prop + ": " + produto[prop];)
+}
+
+// Exercício 10: Função para exibir um objeto:
+
+let estudante = {
+nome: "Maycon"
+idade: "18"
+curso: "Design-gráfico"
+};
+function mostraEstudante(estudante) {
+    console.log(`O estudante ${estudante.nome} tem $ {estudante.idade} anos e está cursando ${estudante.curso}. `);
+}
+mostraEstudante(estudante);
+
+// Exercício 11: Array de objetos:
+
+let livros = [
+{título: "A Bíblia", autor: "Diversos", anoDePublicacao: "Antiguidade",}
+{título:"Tokyo Revengers", autor: "Ken Wakui", anoDePublicacao: 2017 ,}
+{título: "Jujutsu Kaisen", autor: "Gege Akutami", anoDePublicacao: 2018}
+];
+livros.forEach(livro => console.log(livro.título));
+
+// Exercício: Atualzar valores de objetos em um array:
+let carros = [
+{marca: "Nissan", modelo: "Skyline R34", ano: 2025},
+{marca: "Nissan", modelo: "GT-R R35", ano: 2025},
+{marca: "McLaren", modelo: "P1", ano:2025}
+];
+carros.forEach(carro => carro.ano = 2025);
+console.log(carros);
+
+
+// Exercício 13: Encontrar um objeto em um array:
+let pessoas = [
+{nome: "Victor", idade: 24, cidade: "Belo Horizonte",}
+{nome: "Kauan", idade: 17, cidade: "Piauí"}
+{nome: "Levi", idade: 18, cidade: "São Paulo"}
+];
+let pessoaMaior30 = pessoas.find(p => p.idade > 18);
+console.log("Pessoa com mais de 18 anos:", pessoaMaior18.nome);
